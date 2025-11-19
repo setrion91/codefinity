@@ -1,0 +1,21 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd">
+<html><head><meta charset="UTF-8"></head><body><div style="font-size: 16px; margin-bottom: 20px; line-height: 1.6;">
+Hi {{customer_full_name}},
+<br><br>
+Booking <strong>#{{booking_code}}</strong> was updated
+</div>
+<h4 style="margin-bottom: 10px; margin-top: 0px; font-size: 16px; font-weight: bold;">Appointment Information</h4>
+<ul>
+	<li>
+		<span>Status:</span> <strong>{{booking_status}}</strong>
+	</li>
+	<li>
+		<span>Service:</span> <strong>{{service_name}}</strong>
+	</li>
+	<li>
+		<span>Date, Time:</span> <strong>{{start_date}}, {{start_time}} - {{end_time}}</strong>
+	</li>
+</ul>
+<div style="margin-top: 25px;">
+	<a href="https://setrion91.github.io/codefinity/wp-content/plugins/latepoint/lib/views/mailers/customer/%7B%7Bmanage_booking_url_customer%7D%7D" style="display: block; text-decoration: none; padding: 10px; border-radius: 6px; text-align: center; font-size: 18px; color: #fff; background-color: #1e7bff; font-weight: 700;">Manage This Appointment</a>
+</div></body></html>
